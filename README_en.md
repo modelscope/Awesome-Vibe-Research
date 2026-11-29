@@ -107,6 +107,7 @@ Literature search, RAG Q&A, automated survey generation, citation graph analysis
 | paper-search-mcp | MCP/CLI/Skill for agent-facing paper search across arXiv, PubMed, bioRxiv, Semantic Scholar, OpenAlex, and more | tool/skill | <!--stars:openags/paper-search-mcp-->⭐&nbsp;1.9k<!--/stars--> | [GitHub](https://github.com/openags/paper-search-mcp) | - | - |
 | Academic Paper Search | Paper search Skill/MCP for Codex and Claude Code, with cross-source search and deduplication across Crossref, PubMed, arXiv, OpenAlex, and Europe PMC, DOI/PMID verification, and citation export | tool/skill | <!--stars:wp-a/nature-academic-search-->⭐ updating<!--/stars--> | [GitHub](https://github.com/wp-a/nature-academic-search) | [Topic-scoping walkthrough (Chinese)](https://www.wpironman.top/2026/07/academic-search-topic-scoping-workflow/) | - |
 | Zotero-GPT | AI literature-reading plugin inside Zotero, supporting summarization, Q&A, tagging, and note assistance | plugin | <!--stars:MuiseDestiny/zotero-gpt-->⭐&nbsp;7.2k<!--/stars--> | [GitHub](https://github.com/MuiseDestiny/zotero-gpt) | - | - |
+| PaperFlow | Web workspace for research-PDF translation, summaries and Markdown notes; requires selectable text, separate OCR for scans, and source review | Web app | - | [Website](https://paperflow.one/) | [Recorded real-paper excerpt and limits](https://paperflow.one/demo/result) | - |
 
 ---
 
