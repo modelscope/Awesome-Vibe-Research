@@ -141,6 +141,7 @@
 | EurekAgent | 面向可度量科研任务的实验执行环境，支持 Claude Code 会话自动实现方案、Docker 隔离评测、日志追踪和迭代优化 | agent | <!--stars:THU-Team-Eureka/EurekAgent-->⭐&nbsp;88<!--/stars--> | [GitHub](https://github.com/THU-Team-Eureka/EurekAgent) | - | [arXiv 2026](https://arxiv.org/abs/2606.13662) |
 | Jacobian | 面向多项式映射、线性代数和图算法的精确计算与猜想检验工具，提供 MCP 服务器、命令行工具和 Python 库 | tool | <!--stars:morluto/jacobian-->⭐&nbsp;367<!--/stars--> | [GitHub](https://github.com/morluto/jacobian) | - | - |
 | STEER | 面向 Cursor/Claude Code 的 AI4R 实验框架：接入已有训练项目，agent 在固定任务与评分契约下改代码并训练，台账与审查门控保留证据 | agent | <!--stars:xieyulai/steer-->⭐&nbsp;28<!--/stars--> | [GitHub](https://github.com/xieyulai/steer) | - | - |
+| Materials Simulation Skills | 面向计算材料科学的 24 个可复用 Agent Skill 与确定性 Python 校验脚本，覆盖数值稳定性、求解器选型、网格质量、收敛验证、HPC 作业与 FAIR 数据打包（也覆盖 4、8 阶段） | skill | <!--stars:HeshamFS/materials-simulation-skills-->⭐ updating<!--/stars--> | [GitHub](https://github.com/HeshamFS/materials-simulation-skills) | - | - |
 
 ---
 
