@@ -107,6 +107,7 @@
 | paper-search-mcp | 面向 agent 的论文检索 MCP/CLI/Skill，支持 arXiv、PubMed、bioRxiv、Semantic Scholar、OpenAlex 等来源 | tool/skill | <!--stars:openags/paper-search-mcp-->⭐&nbsp;3.1k<!--/stars--> | [GitHub](https://github.com/openags/paper-search-mcp) | - | - |
 | Academic Paper Search | 面向 Codex 和 Claude Code 的论文检索 Skill/MCP，跨 Crossref、PubMed、arXiv、OpenAlex、Europe PMC 检索去重，支持 DOI/PMID 核验与引用导出 | tool/skill | <!--stars:wp-a/nature-academic-search-->⭐&nbsp;384<!--/stars--> | [GitHub](https://github.com/wp-a/nature-academic-search) | [开题检索实测](https://www.wpironman.top/2026/07/academic-search-topic-scoping-workflow/) | - |
 | Zotero-GPT | Zotero 内的 AI 文献阅读插件，支持在文献库中进行摘要、问答、标签和笔记辅助 | plugin | <!--stars:MuiseDestiny/zotero-gpt-->⭐&nbsp;7.5k<!--/stars--> | [GitHub](https://github.com/MuiseDestiny/zotero-gpt) | - | - |
+| 论文简报核对练习 | 用 LoRA 与 QLoRA 两篇公开论文复核四个常被误读的数字，附原文定位、空白核对卡和一次独立核对记录 | workflow | - | - | [练习与核对卡](https://gist.github.com/m8500321/de7b3f645c0f01f60b93336afd09fb1b) | - |
 
 ---
 
