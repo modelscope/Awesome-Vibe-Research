@@ -181,6 +181,8 @@
 | data-to-paper | 多 AI 智能体自主协作，从原始数据完成完整科研并生成可验证论文 | python 包 | [GitHub](https://github.com/Technion-Kishony-lab/data-to-paper) | - |
 | Manage AI Research Projects | 面向 Claude Code/Codex 的科研项目管理 Skill，用于创建可复现项目结构、审计 metadata 与结果追踪，并记录 AI workflow 资产 | skill | [GitHub](https://github.com/Devin-jun/Manage-AI-Research) | [README](https://github.com/Devin-jun/Manage-AI-Research/blob/main/README.zh-CN.md) |
 | OrcaReplay | 在进程外录下 AI agent 的整次运行（逐字节的模型请求与响应、每次工具调用、shell 退出码、文件改动），并可重放：模型回复由录像供给，不调用模型厂商、不花 token，别人无需 API key 也能复现这次实验（录下的工具调用在重放时仍会真实执行） | tool | [GitHub](https://github.com/Continuum-AI-Corp/OrcaReplay) | [集成说明](https://github.com/Continuum-AI-Corp/OrcaReplay/blob/main/docs/integrations.md) |
+| Voice Agent Benchmark Landscape | 16 个公开语音/ASR/说话人分离/会议转写与计算机操作评测基准的溯源目录与零依赖 Node CLI 校验器（MIT/CC0，含 Zenodo DOI `10.5281/zenodo.22227265`），用于语音智能体科研基准选型与引用链接可复现核验 | benchmark/dataset | [GitHub](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape) | [Zenodo DOI](https://doi.org/10.5281/zenodo.22227265) |
+| Office & PDF Local Fidelity and Redaction Hygiene Benchmark | 25 组确定性合成 PDF/DOCX/XLSX/PPTX 语料与零依赖 Python 3.10+ CLI 审计器（MIT `v1.0.0`），用于核验科研文档解析管线中的 PDF `/CropBox` 裁切残留、黑框假脱敏泄露与 OOXML 往返保真度 | benchmark/cli | [GitHub](https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark) | [Release v1.0.0](https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark/releases/tag/v1.0.0) |
 
 ---
 
