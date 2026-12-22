@@ -118,6 +118,7 @@
 |---|---|---|---|---|---|---|
 | Crawl4AI | 面向 LLM/agent 的开源异步网页爬虫和结构化提取框架，支持深度抓取、缓存与可控会话，适合将公开网页资料转为可追溯的研究语料 | tool | <!--stars:unclecode/crawl4ai-->⭐&nbsp;87.2k<!--/stars--> | [GitHub](https://github.com/unclecode/crawl4ai) | [Docs](https://docs.crawl4ai.com/) | - |
 | Docling | 可本地解析 PDF、HTML、表格和科研常见文档，输出保留版面、表格和公式结构的 Markdown 或 JSON，适合把原始材料批量制备为后续分析输入 | python 包 | <!--stars:docling-project/docling-->⭐&nbsp;70.4k<!--/stars--> | [GitHub](https://github.com/docling-project/docling) | [Docs](https://docling-project.github.io/docling/) | [arXiv 2024](https://arxiv.org/abs/2408.09869) |
+| Health Vietnam | 面向公共卫生与医学信息检索的多语言开放参考目录与可安装 AI Agent 技能包：提供无鉴权只读 Remote MCP（12 工具）、60 个浏览器本地/MCP 临床计算器与 52 套循证测验、134,700+ 越南医疗机构目录、8 种完整语言（15 语种门户）及公开方法学中心；仅供科研/教育参考且遵循 Zero-PHI | tool/skill | <!--stars:healthvietnam/healthvietnam.com-->⭐ updating<!--/stars--> | [GitHub](https://github.com/healthvietnam/healthvietnam.com) | [Methodology](https://healthvietnam.com/en/tools/methodology) | [Zenodo DOI](https://doi.org/10.5281/zenodo.25181432) |
 
 ---
 
