@@ -107,6 +107,7 @@
 | paper-search-mcp | 面向 agent 的论文检索 MCP/CLI/Skill，支持 arXiv、PubMed、bioRxiv、Semantic Scholar、OpenAlex 等来源 | tool/skill | <!--stars:openags/paper-search-mcp-->⭐&nbsp;3.1k<!--/stars--> | [GitHub](https://github.com/openags/paper-search-mcp) | - | - |
 | Academic Paper Search | 面向 Codex 和 Claude Code 的论文检索 Skill/MCP，跨 Crossref、PubMed、arXiv、OpenAlex、Europe PMC 检索去重，支持 DOI/PMID 核验与引用导出 | tool/skill | <!--stars:wp-a/nature-academic-search-->⭐&nbsp;384<!--/stars--> | [GitHub](https://github.com/wp-a/nature-academic-search) | [开题检索实测](https://www.wpironman.top/2026/07/academic-search-topic-scoping-workflow/) | - |
 | Zotero-GPT | Zotero 内的 AI 文献阅读插件，支持在文献库中进行摘要、问答、标签和笔记辅助 | plugin | <!--stars:MuiseDestiny/zotero-gpt-->⭐&nbsp;7.5k<!--/stars--> | [GitHub](https://github.com/MuiseDestiny/zotero-gpt) | - | - |
+| OniScholar | 为 AI 智能体打造的文献管理与写作软件：文献库是结构清晰的本地文件夹，Claude Code、Codex 可直接打开，无需 MCP；阅读、写作、引用、排版在一个软件内完成。软件免费，云同步与内置 AI 付费 | tool/skill | <!--stars:onischolar/skills-->⭐&nbsp;3<!--/stars--> | [官网](https://onischolar.com/zh/desktop) · [GitHub Skill](https://github.com/onischolar/skills) | [实践教程](https://dev.to/onischolar/give-claude-code-and-codex-your-research-library-no-mcp-server-required-21pp) | - |
 
 ---
 
