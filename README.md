@@ -141,6 +141,7 @@
 | EurekAgent | 面向可度量科研任务的实验执行环境，支持 Claude Code 会话自动实现方案、Docker 隔离评测、日志追踪和迭代优化 | agent | <!--stars:THU-Team-Eureka/EurekAgent-->⭐&nbsp;88<!--/stars--> | [GitHub](https://github.com/THU-Team-Eureka/EurekAgent) | - | [arXiv 2026](https://arxiv.org/abs/2606.13662) |
 | Jacobian | 面向多项式映射、线性代数和图算法的精确计算与猜想检验工具，提供 MCP 服务器、命令行工具和 Python 库 | tool | <!--stars:morluto/jacobian-->⭐&nbsp;367<!--/stars--> | [GitHub](https://github.com/morluto/jacobian) | - | - |
 | STEER | 面向 Cursor/Claude Code 的 AI4R 实验框架：接入已有训练项目，agent 在固定任务与评分契约下改代码并训练，台账与审查门控保留证据 | agent | <!--stars:xieyulai/steer-->⭐&nbsp;28<!--/stars--> | [GitHub](https://github.com/xieyulai/steer) | - | - |
+| AssayGuard | MIT 开源、离线的科研数据统计前检查 Skill 与 Python 工具，识别重复测量、单位错误、缺失计划对照和独立实验单位歧义；保留原始数据，不替代统计分析。 | skill/tool | <!--stars:minzhebu0429-max/assayguard-->⭐ updating<!--/stars--> | [GitHub](https://github.com/minzhebu0429-max/assayguard) | [公开药动学数据复现](https://github.com/minzhebu0429-max/assayguard/blob/main/docs/indomethacin-case-study.md) | - |
 
 ---
 
