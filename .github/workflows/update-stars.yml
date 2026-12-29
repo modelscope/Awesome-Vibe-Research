@@ -9,6 +9,7 @@ on:
       - main
     paths:
       - 'README.md'
+      - 'README_en.md'
 
 permissions:
   contents: write
@@ -47,6 +48,6 @@ jobs:
             exit 0
           fi
           
-          git add README.md
+          git add README.md README_en.md
           git commit -m "chore: update GitHub stars"
           git push
