@@ -88,6 +88,7 @@ Trend tracking, research inspiration, novelty verification, hypothesis generatio
 |---|---|---|---|---|---|---|
 | SciAgentsDiscovery | MIT open-source scientific discovery system combining knowledge graphs and multi-agent collaboration for cross-domain hypothesis generation | agent | <!--stars:lamm-mit/SciAgentsDiscovery-->⭐&nbsp;615<!--/stars--> | [GitHub](https://github.com/lamm-mit/SciAgentsDiscovery) | - | [arXiv 2024](https://arxiv.org/abs/2409.05556) |
 | AutoDiscovery | AllenAI open-ended scientific discovery framework using Bayesian Surprise to find testable hypotheses from data | benchmark/workflow | <!--stars:allenai/autodiscovery-neurips-->⭐&nbsp;185<!--/stars--> | [GitHub](https://github.com/allenai/autodiscovery-neurips) | - | [NeurIPS 2024](https://arxiv.org/abs/2406.13266) |
+| last30days | Trend research skill for Claude Code, Codex, Cursor, Gemini CLI and other Agent Skills hosts. Searches the last 30 days of Reddit, X, YouTube, Hacker News, Polymarket, GitHub and the web, ranks results by real engagement (upvotes, likes, prediction-market odds) and writes one cited brief, useful for seeing what a community is discussing before picking a topic | skill | <!--stars:mvanhorn/last30days-skill-->⭐&nbsp;72.7k<!--/stars--> | [GitHub](https://github.com/mvanhorn/last30days-skill) | [Skill](https://github.com/mvanhorn/last30days-skill/blob/main/skills/last30days/SKILL.md) | - |
 
 ---
 
@@ -118,6 +119,7 @@ Collect raw materials from the web, documents, and open data sources, then parse
 |---|---|---|---|---|---|---|
 | Crawl4AI | Open-source asynchronous web crawler and structured-extraction framework for LLMs/agents, with deep crawling, caching, and controllable sessions; suitable for turning public web materials into traceable research corpora | tool | <!--stars:unclecode/crawl4ai-->⭐ updating<!--/stars--> | [GitHub](https://github.com/unclecode/crawl4ai) | [Docs](https://docs.crawl4ai.com/) | - |
 | Docling | Local parser for PDFs, HTML, tables, and common research documents, exporting Markdown or JSON while preserving layout, tables, and formulas; suitable for batch preparation of raw materials for downstream analysis | python pkg | <!--stars:docling-project/docling-->⭐ updating<!--/stars--> | [GitHub](https://github.com/docling-project/docling) | [Docs](https://docling-project.github.io/docling/) | [arXiv 2024](https://arxiv.org/abs/2408.09869) |
+| Firecrawl | Open-source context API for AI agents that searches, scrapes, and crawls public web pages and converts pages and documents such as PDFs into Markdown or structured JSON while keeping the source URL; suitable for preparing research corpora in batches; an MCP server and skills let AI agents call it directly | tool | <!--stars:firecrawl/firecrawl-->⭐ updating<!--/stars--> | [GitHub](https://github.com/firecrawl/firecrawl) · [MCP](https://github.com/firecrawl/firecrawl-mcp-server) · [Skills](https://github.com/firecrawl/skills) | [Website](https://www.firecrawl.dev/?utm_source=awesome-vibe-research&utm_medium=integration) · [Docs](https://docs.firecrawl.dev/introduction?utm_source=awesome-vibe-research&utm_medium=integration) | - |
 
 ---
 
@@ -141,6 +143,8 @@ Coding, experiment running, statistical analysis, failure analysis, robustness c
 | EurekAgent | Execution environment for metric-driven research tasks, supporting Claude Code sessions for implementation, Docker-isolated evaluation, logging, and iterative optimization | agent | <!--stars:THU-Team-Eureka/EurekAgent-->⭐&nbsp;55<!--/stars--> | [GitHub](https://github.com/THU-Team-Eureka/EurekAgent) | - | [arXiv 2026](https://arxiv.org/abs/2606.13662) |
 | Jacobian | MCP server, CLI, and Python library for exact computation and conjecture testing across polynomial maps, linear algebra, and graph algorithms | tool | <!--stars:morluto/jacobian-->⭐ updating<!--/stars--> | [GitHub](https://github.com/morluto/jacobian) | - | - |
 | STEER | AI4R experiment framework for Cursor/Claude Code: connect existing training projects, let agents edit and train under a fixed task/scorer contract with ledgers and audit gates | agent | <!--stars:xieyulai/steer-->⭐ updating<!--/stars--> | [GitHub](https://github.com/xieyulai/steer) | - | - |
+| AgentFEM | Finite-element tool for researchers and AI assistants to run structural, thermal and vibration analyses, preserving editable models, results and verification records; includes reusable teaching examples | tool | <!--stars:haoming-luo/agentfem-->⭐ updating<!--/stars--> | [GitHub](https://github.com/haoming-luo/agentfem) | [Six worked examples](https://lab.haoming-luo.com/learn/?lang=en) | - |
+| Materials Simulation Skills | 24 reusable Agent Skills with deterministic Python calculators for computational materials science: numerical stability, solvers, meshing, convergence V&V, HPC workflows, and FAIR packaging (also covers Stages 4 and 8) | skill | <!--stars:HeshamFS/materials-simulation-skills-->⭐ updating<!--/stars--> | [GitHub](https://github.com/HeshamFS/materials-simulation-skills) | - | - |
 
 ---
 
@@ -152,6 +156,7 @@ Publication-quality figures, schematic generation, data dashboards. Slides/poste
 |---|---|---|---|---|---|---|
 | PaperBanana | Multi-agent framework for automated academic illustration, generating publication-ready charts from text descriptions | agent | <!--stars:dwzhu-pku/PaperBanana-->⭐&nbsp;6.6k<!--/stars--> | [GitHub](https://github.com/dwzhu-pku/PaperBanana) | [Demo](https://dwzhu-pku.github.io/PaperBanana/) | [arXiv 2025](https://modelscope.cn/papers/2601.23265/) |
 | codex-paper-figure-skill | Codex skill that turns paper sections, method descriptions, and figure concepts into editable draw.io academic figures | skill | <!--stars:pengqianhan/codex-paper-figure-skill-->⭐ updating<!--/stars--> | [GitHub](https://github.com/pengqianhan/codex-paper-figure-skill) | - | - |
+| Origin MCP | Call licensed Origin/OriginPro from AI on Windows to perform weighted data fitting, export single- or double-column journal figures, and keep the Origin project editable | MCP | <!--stars:Ge-Shun/origin-mcp-->⭐ updating<!--/stars--> | [GitHub](https://github.com/Ge-Shun/origin-mcp) | [Journal figure example](https://github.com/Ge-Shun/origin-mcp/blob/main/docs/tools.md#journal-png-export) | - |
 
 ---
 
@@ -166,6 +171,7 @@ Drafting, polishing, citation verification, LaTeX assistance, rebuttal, reviewin
 | Research Paper Lifecycle Skills | Agent Skills package for literature review, citation verification, submission checks, rebuttals, artifacts, slides, and posters | skill | <!--stars:ShaishavMaisuria/research-paper-lifecycle-skills-->⭐ updating<!--/stars--> | [GitHub](https://github.com/ShaishavMaisuria/research-paper-lifecycle-skills) | [Website](https://shaishavmaisuria.github.io/research-paper-lifecycle-skills/) | - |
 | ScholarCopilot | Open-source academic writing assistant that jointly performs text completion and context-aware paper retrieval to suggest and insert relevant citations while drafting | tool | <!--stars:TIGER-AI-Lab/ScholarCopilot-->⭐&nbsp;251<!--/stars--> | [GitHub](https://github.com/TIGER-AI-Lab/ScholarCopilot) | [Demo](https://huggingface.co/spaces/TIGER-Lab/ScholarCopilot) | [COLM 2025](https://arxiv.org/abs/2504.00824) |
 | PaperPRISM | Codex-native research-to-paper workflow helping AI researchers organize existing research assets, plan paper structure, check claims against evidence, write LaTeX manuscripts, simulate reviews, and plan revisions | workflow | <!--stars:XueruiSu/Paper-PRISM-->⭐ updating<!--/stars--> | [GitHub](https://github.com/XueruiSu/Paper-PRISM) | [Quick Start](https://github.com/XueruiSu/Paper-PRISM#quick-start) | - |
+| Oleafly | Local-first LaTeX, Typst and Markdown scientific writing editor with live PDF preview, Zotero citations, Git history and real-time collaboration, and direct invocation of agents such as Claude Code and Codex; also covers citation management in Stage 2 | tool | <!--stars:Oleafly/Oleafly-->⭐ updating<!--/stars--> | [GitHub](https://github.com/Oleafly/Oleafly) | [Website](https://oleafly.com) | - |
 
 ---
 
