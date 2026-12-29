@@ -161,6 +161,7 @@
 | PaperBanana | 多 agent 学术插图自动化生成框架，从文本描述生成出版级图表和统计图 | agent | <!--stars:dwzhu-pku/PaperBanana-->⭐&nbsp;7.6k<!--/stars--> | [GitHub](https://github.com/dwzhu-pku/PaperBanana) | [Demo](https://dwzhu-pku.github.io/PaperBanana/) | [arXiv 2025](https://modelscope.cn/papers/2601.23265/) |
 | codex-paper-figure-skill | 面向 Codex 的论文插图生成 Skill，将论文段落、方法描述和图示想法转化为可编辑的 draw.io 学术图 | skill | <!--stars:pengqianhan/codex-paper-figure-skill-->⭐&nbsp;27<!--/stars--> | [GitHub](https://github.com/pengqianhan/codex-paper-figure-skill) | - | - |
 | Origin MCP | 在 Windows 上用 AI 调用已授权的 Origin/OriginPro，对实验数据做加权拟合，导出单栏或双栏图并保留可编辑的工程 | MCP | <!--stars:Ge-Shun/origin-mcp-->⭐ updating<!--/stars--> | [GitHub](https://github.com/Ge-Shun/origin-mcp) | [期刊绘图示例](https://github.com/Ge-Shun/origin-mcp/blob/main/docs/tools.md#journal-png-export) | - |
+| mpltweak | 拖拽式调整 matplotlib 多子图布局（位置/字号/图例/样式），确认后把数值精确写回脚本源码；面向论文配图排版 | skill | <!--stars:shdbl/mpltweak-->⭐&nbsp;3<!--/stars--> | [GitHub](https://github.com/shdbl/mpltweak) · [PyPI](https://pypi.org/project/mpltweak/) | - | - |
 
 ---
 
