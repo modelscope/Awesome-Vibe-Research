@@ -175,6 +175,7 @@
 | RefChecker | 学术参考文献验证工具，可检查引用真实性、元数据错误和疑似伪造引用 | tool | <!--stars:markrussinovich/refchecker-->⭐&nbsp;608<!--/stars--> | [GitHub](https://github.com/markrussinovich/refchecker) | - | - |
 | Research Paper Lifecycle Skills | 面向 Agent 的论文全生命周期 Skill 套件，覆盖文献综述、引用核验、投稿检查、审稿回复、artifact、幻灯片和海报 | skill | <!--stars:ShaishavMaisuria/research-paper-lifecycle-skills-->⭐&nbsp;134<!--/stars--> | [GitHub](https://github.com/ShaishavMaisuria/research-paper-lifecycle-skills) | [Website](https://shaishavmaisuria.github.io/research-paper-lifecycle-skills/) | - |
 | ScholarCopilot | 开源学术写作助手，联合文本续写与上下文感知的论文检索，在生成过程中建议并插入相关引用 | tool | <!--stars:TIGER-AI-Lab/ScholarCopilot-->⭐&nbsp;253<!--/stars--> | [GitHub](https://github.com/TIGER-AI-Lab/ScholarCopilot) | [Demo](https://huggingface.co/spaces/TIGER-Lab/ScholarCopilot) | [COLM 2025](https://arxiv.org/abs/2504.00824) |
+| PaperPRISM | 面向 Codex 的 Research-to-Paper 工作流，帮助 AI 研究者组织已有研究材料、规划论文结构、核查主张与证据，并完成 LaTeX 写作、模拟审稿与修订规划 | workflow | <!--stars:XueruiSu/Paper-PRISM-->⭐ updating<!--/stars--> | [GitHub](https://github.com/XueruiSu/Paper-PRISM) | [快速上手](https://github.com/XueruiSu/Paper-PRISM#quick-start) | - |
 | Oleafly | 本地优先的 LaTeX、Typst、Markdown 科研写作编辑器，带 PDF 实时预览、Zotero 引用、Git 历史和实时协作，可在项目里直接调用 Claude Code、Codex 等智能体；也覆盖 2 的引用管理 | tool | <!--stars:Oleafly/Oleafly-->⭐&nbsp;1.5k<!--/stars--> | [GitHub](https://github.com/Oleafly/Oleafly) | [Website](https://oleafly.com) | - |
 
 ---
