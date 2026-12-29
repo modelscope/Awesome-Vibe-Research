@@ -34,8 +34,8 @@ def format_stars(count: int) -> str:
 
 
 def parse_existing_stars(badge_text: str) -> str | None:
-    """Extract existing star count from badge text like '⭐ 87.2k'."""
-    match = re.search(r"⭐\s*([\d.]+[kM]?)", badge_text.strip())
+    """Extract existing star count from badge text like '⭐&nbsp;87.2k' or '⭐ 87.2k'."""
+    match = re.search(r"⭐(?:&nbsp;|\s)*([\d.]+[kM]?)", badge_text.strip())
     return match.group(1) if match else None
 
 
@@ -166,7 +166,8 @@ def main() -> int:
         any_updated = True
         print(f"\n{readme_path} updated. ({skipped_count} repos skipped, {updated_count} updated)")
     
-    return 1 if any_had_error else 0
+    # Partial fetch failures must not block committing the other updated badges.
+    return 0
 
 
 if __name__ == "__main__":
