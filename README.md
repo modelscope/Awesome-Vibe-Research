@@ -89,7 +89,7 @@
 |---|---|---|---|---|---|---|
 | SciAgentsDiscovery | MIT 开源的科学发现多智能体系统，结合知识图谱与 agent 协作用于跨学科假说生成 | agent | <!--stars:lamm-mit/SciAgentsDiscovery-->⭐&nbsp;649<!--/stars--> | [GitHub](https://github.com/lamm-mit/SciAgentsDiscovery) | - | [arXiv 2024](https://arxiv.org/abs/2409.05556) |
 | AutoDiscovery | AllenAI 开源的开放式科学发现框架，通过 Bayesian Surprise 从数据中发现可验证假说 | benchmark/workflow | <!--stars:allenai/autodiscovery-neurips-->⭐&nbsp;217<!--/stars--> | [GitHub](https://github.com/allenai/autodiscovery-neurips) | - | [NeurIPS 2024](https://arxiv.org/abs/2406.13266) |
-| last30days | 面向 Claude Code、Codex 等 Agent 的趋势调研 Skill，汇总 Reddit、X、GitHub 及 arXiv 等平台近 30 天的热门内容，按真实互动热度排序并生成带引用的简报，帮助快速了解领域动向 | skill | <!--stars:mvanhorn/last30days-skill-->⭐&nbsp;88.5k<!--/stars--> | [GitHub](https://github.com/mvanhorn/last30days-skill) | [Skill](https://github.com/mvanhorn/last30days-skill/blob/main/skills/last30days/SKILL.md) | - |
+| last30days | 面向 Claude Code、Codex 等 Agent 的趋势调研 Skill，汇总 Reddit、X、GitHub 及 arXiv 等平台近 30 天的热门内容，按真实互动热度排序并生成带引用的简报，帮助快速了解领域动向 | skill | <!--stars:mvanhorn/last30days-skill-->⭐&nbsp;88.6k<!--/stars--> | [GitHub](https://github.com/mvanhorn/last30days-skill) | [Skill](https://github.com/mvanhorn/last30days-skill/blob/main/skills/last30days/SKILL.md) | - |
 
 ---
 
@@ -118,10 +118,10 @@
 
 | 项目名称 | 描述 | 类型 | Stars | 链接 | Demo | Paper |
 |---|---|---|---|---|---|---|
-| Crawl4AI | 面向 LLM/agent 的开源异步网页爬虫和结构化提取框架，支持深度抓取、缓存与可控会话，适合将公开网页资料转为可追溯的研究语料 | tool | <!--stars:unclecode/crawl4ai-->⭐&nbsp;89.5k<!--/stars--> | [GitHub](https://github.com/unclecode/crawl4ai) | [Docs](https://docs.crawl4ai.com/) | - |
+| Crawl4AI | 面向 LLM/agent 的开源异步网页爬虫和结构化提取框架，支持深度抓取、缓存与可控会话，适合将公开网页资料转为可追溯的研究语料 | tool | <!--stars:unclecode/crawl4ai-->⭐&nbsp;89.6k<!--/stars--> | [GitHub](https://github.com/unclecode/crawl4ai) | [Docs](https://docs.crawl4ai.com/) | - |
 | Docling | 可本地解析 PDF、HTML、表格和科研常见文档，输出保留版面、表格和公式结构的 Markdown 或 JSON，适合把原始材料批量制备为后续分析输入 | python 包 | <!--stars:docling-project/docling-->⭐&nbsp;72.6k<!--/stars--> | [GitHub](https://github.com/docling-project/docling) | [Docs](https://docling-project.github.io/docling/) | [arXiv 2024](https://arxiv.org/abs/2408.09869) |
-| Firecrawl | 面向 AI agent 的开源 context API、MCP、Skills，可搜索、抓取和爬取公开网页，把网页及 PDF 等文档转为 Markdown 或结构化 JSON 并保留来源 URL，适合批量制备研究语料 | tool | <!--stars:firecrawl/firecrawl-->⭐&nbsp;225.1k<!--/stars--> | [GitHub](https://github.com/firecrawl/firecrawl) · [MCP](https://github.com/firecrawl/firecrawl-mcp-server) · [Skills](https://github.com/firecrawl/skills) | [Website](https://www.firecrawl.dev/?utm_source=awesome-vibe-research&utm_medium=integration) · [Docs](https://docs.firecrawl.dev/introduction?utm_source=awesome-vibe-research&utm_medium=integration) | - |
-| Jev Social | 用于社交媒体研究的浏览器取证 agent：Jev 从有界只读操作中选择 Instagram、TikTok 或 LinkedIn 的搜索、详情与评论读取，本地 `socai CLI` 在研究者已登录的 Chrome 中执行，并保留带来源链接的证据与报告 | agent/tool | <!--stars:socai-io/jev-social-->⭐&nbsp;256<!--/stars--> | [GitHub](https://github.com/socai-io/jev-social) | [已记录的 Instagram 报告](https://github.com/socai-io/jev-social/blob/c411ae1532dd37ab94f8164f13552ed05f4c9ecc/docs/example-report.md) | - |
+| Firecrawl | 面向 AI agent 的开源 context API、MCP、Skills，可搜索、抓取和爬取公开网页，把网页及 PDF 等文档转为 Markdown 或结构化 JSON 并保留来源 URL，适合批量制备研究语料 | tool | <!--stars:firecrawl/firecrawl-->⭐&nbsp;225.2k<!--/stars--> | [GitHub](https://github.com/firecrawl/firecrawl) · [MCP](https://github.com/firecrawl/firecrawl-mcp-server) · [Skills](https://github.com/firecrawl/skills) | [Website](https://www.firecrawl.dev/?utm_source=awesome-vibe-research&utm_medium=integration) · [Docs](https://docs.firecrawl.dev/introduction?utm_source=awesome-vibe-research&utm_medium=integration) | - |
+| Jev Social | 用于社交媒体研究的浏览器取证 agent：Jev 从有界只读操作中选择 Instagram、TikTok 或 LinkedIn 的搜索、详情与评论读取，本地 `socai CLI` 在研究者已登录的 Chrome 中执行，并保留带来源链接的证据与报告 | agent/tool | <!--stars:socai-io/jev-social-->⭐&nbsp;257<!--/stars--> | [GitHub](https://github.com/socai-io/jev-social) | [已记录的 Instagram 报告](https://github.com/socai-io/jev-social/blob/c411ae1532dd37ab94f8164f13552ed05f4c9ecc/docs/example-report.md) | - |
 
 ---
 
