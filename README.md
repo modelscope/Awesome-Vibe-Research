@@ -143,6 +143,7 @@
 | Jacobian | 面向多项式映射、线性代数和图算法的精确计算与猜想检验工具，提供 MCP 服务器、命令行工具和 Python 库 | tool | <!--stars:morluto/jacobian-->⭐&nbsp;367<!--/stars--> | [GitHub](https://github.com/morluto/jacobian) | - | - |
 | STEER | 面向 Cursor/Claude Code 的 AI4R 实验框架：接入已有训练项目，agent 在固定任务与评分契约下改代码并训练，台账与审查门控保留证据 | agent | <!--stars:xieyulai/steer-->⭐&nbsp;28<!--/stars--> | [GitHub](https://github.com/xieyulai/steer) | - | - |
 | AgentFEM | 面向研究者与 AI 助手的有限元计算工具，用于结构、传热和振动分析；保留可编辑模型、计算结果与核验记录，附带可复用教学案例 | tool | <!--stars:haoming-luo/agentfem-->⭐ updating<!--/stars--> | [GitHub](https://github.com/haoming-luo/agentfem) | [六个计算案例](https://lab.haoming-luo.com/learn/) | - |
+| Materials Simulation Skills | 面向计算材料科学的 24 个可复用 Agent Skill 与确定性 Python 校验脚本，覆盖数值稳定性、求解器选型、网格质量、收敛验证、HPC 作业与 FAIR 数据打包（也覆盖 4、8 阶段） | skill | <!--stars:HeshamFS/materials-simulation-skills-->⭐ updating<!--/stars--> | [GitHub](https://github.com/HeshamFS/materials-simulation-skills) | - | - |
 
 ---
 

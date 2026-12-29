@@ -143,6 +143,7 @@ Coding, experiment running, statistical analysis, failure analysis, robustness c
 | Jacobian | MCP server, CLI, and Python library for exact computation and conjecture testing across polynomial maps, linear algebra, and graph algorithms | tool | <!--stars:morluto/jacobian-->⭐ updating<!--/stars--> | [GitHub](https://github.com/morluto/jacobian) | - | - |
 | STEER | AI4R experiment framework for Cursor/Claude Code: connect existing training projects, let agents edit and train under a fixed task/scorer contract with ledgers and audit gates | agent | <!--stars:xieyulai/steer-->⭐ updating<!--/stars--> | [GitHub](https://github.com/xieyulai/steer) | - | - |
 | AgentFEM | Finite-element tool for researchers and AI assistants to run structural, thermal and vibration analyses, preserving editable models, results and verification records; includes reusable teaching examples | tool | <!--stars:haoming-luo/agentfem-->⭐ updating<!--/stars--> | [GitHub](https://github.com/haoming-luo/agentfem) | [Six worked examples](https://lab.haoming-luo.com/learn/?lang=en) | - |
+| Materials Simulation Skills | 24 reusable Agent Skills with deterministic Python calculators for computational materials science: numerical stability, solvers, meshing, convergence V&V, HPC workflows, and FAIR packaging (also covers Stages 4 and 8) | skill | <!--stars:HeshamFS/materials-simulation-skills-->⭐ updating<!--/stars--> | [GitHub](https://github.com/HeshamFS/materials-simulation-skills) | - | - |
 
 ---
 
