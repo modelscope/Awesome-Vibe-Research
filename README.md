@@ -118,6 +118,7 @@
 |---|---|---|---|---|---|---|
 | Crawl4AI | 面向 LLM/agent 的开源异步网页爬虫和结构化提取框架，支持深度抓取、缓存与可控会话，适合将公开网页资料转为可追溯的研究语料 | tool | <!--stars:unclecode/crawl4ai-->⭐&nbsp;87.2k<!--/stars--> | [GitHub](https://github.com/unclecode/crawl4ai) | [Docs](https://docs.crawl4ai.com/) | - |
 | Docling | 可本地解析 PDF、HTML、表格和科研常见文档，输出保留版面、表格和公式结构的 Markdown 或 JSON，适合把原始材料批量制备为后续分析输入 | python 包 | <!--stars:docling-project/docling-->⭐&nbsp;70.4k<!--/stars--> | [GitHub](https://github.com/docling-project/docling) | [Docs](https://docling-project.github.io/docling/) | [arXiv 2024](https://arxiv.org/abs/2408.09869) |
+| Firecrawl | 面向 AI agent 的开源 context API，可搜索、抓取和爬取公开网页，把网页及 PDF 等文档转为 Markdown 或结构化 JSON 并保留来源 URL，适合批量制备研究语料；另提供 MCP 服务器和 Skills，供 AI agent 直接调用 | tool | <!--stars:firecrawl/firecrawl-->⭐ updating<!--/stars--> | [GitHub](https://github.com/firecrawl/firecrawl) · [MCP](https://github.com/firecrawl/firecrawl-mcp-server) · [Skills](https://github.com/firecrawl/skills) | [Website](https://www.firecrawl.dev/?utm_source=awesome-vibe-research&utm_medium=integration) · [Docs](https://docs.firecrawl.dev/introduction?utm_source=awesome-vibe-research&utm_medium=integration) | - |
 
 ---
 
@@ -141,6 +142,7 @@
 | EurekAgent | 面向可度量科研任务的实验执行环境，支持 Claude Code 会话自动实现方案、Docker 隔离评测、日志追踪和迭代优化 | agent | <!--stars:THU-Team-Eureka/EurekAgent-->⭐&nbsp;88<!--/stars--> | [GitHub](https://github.com/THU-Team-Eureka/EurekAgent) | - | [arXiv 2026](https://arxiv.org/abs/2606.13662) |
 | Jacobian | 面向多项式映射、线性代数和图算法的精确计算与猜想检验工具，提供 MCP 服务器、命令行工具和 Python 库 | tool | <!--stars:morluto/jacobian-->⭐&nbsp;367<!--/stars--> | [GitHub](https://github.com/morluto/jacobian) | - | - |
 | STEER | 面向 Cursor/Claude Code 的 AI4R 实验框架：接入已有训练项目，agent 在固定任务与评分契约下改代码并训练，台账与审查门控保留证据 | agent | <!--stars:xieyulai/steer-->⭐&nbsp;28<!--/stars--> | [GitHub](https://github.com/xieyulai/steer) | - | - |
+| AgentFEM | 面向研究者与 AI 助手的有限元计算工具，用于结构、传热和振动分析；保留可编辑模型、计算结果与核验记录，附带可复用教学案例 | tool | <!--stars:haoming-luo/agentfem-->⭐ updating<!--/stars--> | [GitHub](https://github.com/haoming-luo/agentfem) | [六个计算案例](https://lab.haoming-luo.com/learn/) | - |
 | Materials Simulation Skills | 面向计算材料科学的 24 个可复用 Agent Skill 与确定性 Python 校验脚本，覆盖数值稳定性、求解器选型、网格质量、收敛验证、HPC 作业与 FAIR 数据打包（也覆盖 4、8 阶段） | skill | <!--stars:HeshamFS/materials-simulation-skills-->⭐ updating<!--/stars--> | [GitHub](https://github.com/HeshamFS/materials-simulation-skills) | - | - |
 
 ---
@@ -153,6 +155,7 @@
 |---|---|---|---|---|---|---|
 | PaperBanana | 多 agent 学术插图自动化生成框架，从文本描述生成出版级图表和统计图 | agent | <!--stars:dwzhu-pku/PaperBanana-->⭐&nbsp;7.6k<!--/stars--> | [GitHub](https://github.com/dwzhu-pku/PaperBanana) | [Demo](https://dwzhu-pku.github.io/PaperBanana/) | [arXiv 2025](https://modelscope.cn/papers/2601.23265/) |
 | codex-paper-figure-skill | 面向 Codex 的论文插图生成 Skill，将论文段落、方法描述和图示想法转化为可编辑的 draw.io 学术图 | skill | <!--stars:pengqianhan/codex-paper-figure-skill-->⭐&nbsp;27<!--/stars--> | [GitHub](https://github.com/pengqianhan/codex-paper-figure-skill) | - | - |
+| Origin MCP | 在 Windows 上用 AI 调用已授权的 Origin/OriginPro，对实验数据做加权拟合，导出单栏或双栏图并保留可编辑的工程 | MCP | <!--stars:Ge-Shun/origin-mcp-->⭐ updating<!--/stars--> | [GitHub](https://github.com/Ge-Shun/origin-mcp) | [期刊绘图示例](https://github.com/Ge-Shun/origin-mcp/blob/main/docs/tools.md#journal-png-export) | - |
 
 ---
 
@@ -166,6 +169,7 @@
 | RefChecker | 学术参考文献验证工具，可检查引用真实性、元数据错误和疑似伪造引用 | tool | <!--stars:markrussinovich/refchecker-->⭐&nbsp;568<!--/stars--> | [GitHub](https://github.com/markrussinovich/refchecker) | - | - |
 | Research Paper Lifecycle Skills | 面向 Agent 的论文全生命周期 Skill 套件，覆盖文献综述、引用核验、投稿检查、审稿回复、artifact、幻灯片和海报 | skill | <!--stars:ShaishavMaisuria/research-paper-lifecycle-skills-->⭐&nbsp;61<!--/stars--> | [GitHub](https://github.com/ShaishavMaisuria/research-paper-lifecycle-skills) | [Website](https://shaishavmaisuria.github.io/research-paper-lifecycle-skills/) | - |
 | ScholarCopilot | 开源学术写作助手，联合文本续写与上下文感知的论文检索，在生成过程中建议并插入相关引用 | tool | <!--stars:TIGER-AI-Lab/ScholarCopilot-->⭐&nbsp;253<!--/stars--> | [GitHub](https://github.com/TIGER-AI-Lab/ScholarCopilot) | [Demo](https://huggingface.co/spaces/TIGER-Lab/ScholarCopilot) | [COLM 2025](https://arxiv.org/abs/2504.00824) |
+| Oleafly | 本地优先的 LaTeX、Typst、Markdown 科研写作编辑器，带 PDF 实时预览、Zotero 引用、Git 历史和实时协作，可在项目里直接调用 Claude Code、Codex 等智能体；也覆盖 2 的引用管理 | tool | <!--stars:Oleafly/Oleafly-->⭐ updating<!--/stars--> | [GitHub](https://github.com/Oleafly/Oleafly) | [Website](https://oleafly.com) | - |
 
 ---
 
