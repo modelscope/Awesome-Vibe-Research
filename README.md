@@ -77,7 +77,7 @@
 | Tashan Research Skills | 国科大他山团队自研的 16 个科研 skills，按文献证据、研究构思、成果表达、协作沉淀、工具测评五类整理，每个技能自带脚本、模板和测试 | skill | <!--stars:TashanGKD/tashan-research-skills-->⭐&nbsp;22<!--/stars--> | [GitHub](https://github.com/TashanGKD/tashan-research-skills) | - | - |
 | BrainPilot | 开源多智能体科研工作台，覆盖文献调研、实验与数据分析、代码执行和写作，支持自部署、云端体验及 Graph of Trace 执行追踪 | agent/应用 | <!--stars:NeuroAIHub/BrainPilot-->⭐&nbsp;1.1k<!--/stars--> | [GitHub](https://github.com/NeuroAIHub/BrainPilot) | [Demo](https://brainpilot.chat) | [arXiv 2026](https://arxiv.org/abs/2607.15079) |
 | Raven | 多智能体 harness 上的自主实验闭环：Host Agent 把任务拆成 DAG，自主完成实验规划、代码编写、运行与评估，并只保留通过验证的改动；同一套流程也可分派给内置的研究、编程、设计、值守 Agent | agent | <!--stars:EverMind-AI/Raven-->⭐&nbsp;6.2k<!--/stars--> | [GitHub](https://github.com/EverMind-AI/Raven) | [Demo](https://raven.evermind.ai) | [arXiv 2026](https://arxiv.org/abs/2609.33439) |
-| Agon | 以 Prompt Economy 为核心的全学科自主科研系统，把 prompt 工程当作工程来做：18 个角色共 230.6 KiB prompt，是跨学科 autoresearch 系统中 prompt 体量最小的；不改提示词已覆盖 10 多个学科，最长一次无人值守运行 30 天 | agent | <!--stars:AutoResearch-Factory/Agon-->⭐ updating<!--/stars--> | [GitHub](https://github.com/AutoResearch-Factory/Agon) | [Website](https://haizhaoyang.github.io/research/autoresearch.html) | [arXiv 2026](https://modelscope.cn/papers/2606.24177/) |
+| Agon | 基于 Claude Code 插件的全学科自主科研系统，按选题、想法、方案、实验四个阶段组织多角色 agent 闭环完成文献核查、代码实现与互审；各阶段通过磁盘文件交接，可恢复、可审计，支持长时间无人值守运行 | agent | <!--stars:AutoResearch-Factory/Agon-->⭐ updating<!--/stars--> | [GitHub](https://github.com/AutoResearch-Factory/Agon) | [Website](https://haizhaoyang.github.io/research/autoresearch.html) | [arXiv 2026](https://modelscope.cn/papers/2606.24177/) |
 
 ---
 
@@ -120,8 +120,8 @@
 |---|---|---|---|---|---|---|
 | Crawl4AI | 面向 LLM/agent 的开源异步网页爬虫和结构化提取框架，支持深度抓取、缓存与可控会话，适合将公开网页资料转为可追溯的研究语料 | tool | <!--stars:unclecode/crawl4ai-->⭐&nbsp;87.2k<!--/stars--> | [GitHub](https://github.com/unclecode/crawl4ai) | [Docs](https://docs.crawl4ai.com/) | - |
 | Docling | 可本地解析 PDF、HTML、表格和科研常见文档，输出保留版面、表格和公式结构的 Markdown 或 JSON，适合把原始材料批量制备为后续分析输入 | python 包 | <!--stars:docling-project/docling-->⭐&nbsp;70.4k<!--/stars--> | [GitHub](https://github.com/docling-project/docling) | [Docs](https://docling-project.github.io/docling/) | [arXiv 2024](https://arxiv.org/abs/2408.09869) |
-| Firecrawl | 面向 AI agent 的开源 context API，可搜索、抓取和爬取公开网页，把网页及 PDF 等文档转为 Markdown 或结构化 JSON 并保留来源 URL，适合批量制备研究语料；另提供 MCP 服务器和 Skills，供 AI agent 直接调用 | tool | <!--stars:firecrawl/firecrawl-->⭐ updating<!--/stars--> | [GitHub](https://github.com/firecrawl/firecrawl) · [MCP](https://github.com/firecrawl/firecrawl-mcp-server) · [Skills](https://github.com/firecrawl/skills) | [Website](https://www.firecrawl.dev/?utm_source=awesome-vibe-research&utm_medium=integration) · [Docs](https://docs.firecrawl.dev/introduction?utm_source=awesome-vibe-research&utm_medium=integration) | - |
-| Jev Social | 用于社交媒体研究的浏览器取证 agent：Jev 从有界只读操作中选择 Instagram、TikTok 或 LinkedIn 的搜索、详情与评论读取，本地 `socai CLI` 在研究者已登录的 Chrome 中执行，并保留带来源链接的证据与报告；使用前仍须核对平台条款、数据许可和伦理要求 | agent/tool | <!--stars:socai-io/jev-social-->⭐ updating<!--/stars--> | [GitHub](https://github.com/socai-io/jev-social) | [已记录的 Instagram 报告](https://github.com/socai-io/jev-social/blob/c411ae1532dd37ab94f8164f13552ed05f4c9ecc/docs/example-report.md) | - |
+| Firecrawl | 面向 AI agent 的开源 context API、MCP、Skills，可搜索、抓取和爬取公开网页，把网页及 PDF 等文档转为 Markdown 或结构化 JSON 并保留来源 URL，适合批量制备研究语料 | tool | <!--stars:firecrawl/firecrawl-->⭐ updating<!--/stars--> | [GitHub](https://github.com/firecrawl/firecrawl) · [MCP](https://github.com/firecrawl/firecrawl-mcp-server) · [Skills](https://github.com/firecrawl/skills) | [Website](https://www.firecrawl.dev/?utm_source=awesome-vibe-research&utm_medium=integration) · [Docs](https://docs.firecrawl.dev/introduction?utm_source=awesome-vibe-research&utm_medium=integration) | - |
+| Jev Social | 用于社交媒体研究的浏览器取证 agent：Jev 从有界只读操作中选择 Instagram、TikTok 或 LinkedIn 的搜索、详情与评论读取，本地 `socai CLI` 在研究者已登录的 Chrome 中执行，并保留带来源链接的证据与报告 | agent/tool | <!--stars:socai-io/jev-social-->⭐ updating<!--/stars--> | [GitHub](https://github.com/socai-io/jev-social) | [已记录的 Instagram 报告](https://github.com/socai-io/jev-social/blob/c411ae1532dd37ab94f8164f13552ed05f4c9ecc/docs/example-report.md) | - |
 
 ---
 
@@ -191,7 +191,7 @@
 | Paper2Code | 多智能体系统，将学术论文自动转化为可运行的代码仓库 | agent | [GitHub](https://github.com/going-doer/Paper2Code) | [Quick Start](https://github.com/going-doer/Paper2Code#-quick-start) |
 | data-to-paper | 多 AI 智能体自主协作，从原始数据完成完整科研并生成可验证论文 | python 包 | [GitHub](https://github.com/Technion-Kishony-lab/data-to-paper) | - |
 | Manage AI Research Projects | 面向 Claude Code/Codex 的科研项目管理 Skill，用于创建可复现项目结构、审计 metadata 与结果追踪，并记录 AI workflow 资产 | skill | [GitHub](https://github.com/Devin-jun/Manage-AI-Research) | [README](https://github.com/Devin-jun/Manage-AI-Research/blob/main/README.zh-CN.md) |
-| OrcaReplay | 在进程外录下 AI agent 的整次运行（逐字节的模型请求与响应、每次工具调用、shell 退出码、文件改动），并可重放：模型回复由录像供给，不调用模型厂商、不花 token，别人无需 API key 也能复现这次实验（录下的工具调用在重放时仍会真实执行） | tool | [GitHub](https://github.com/Continuum-AI-Corp/OrcaReplay) | [集成说明](https://github.com/Continuum-AI-Corp/OrcaReplay/blob/main/docs/integrations.md) |
+| OrcaReplay | 本地录制 AI agent 的模型交互与工具执行轨迹，重放时模型响应由录像回放、不耗模型 token，支持无需 API key 离线复现实验或从指定步骤换模型重跑 | tool | [GitHub](https://github.com/Continuum-AI-Corp/OrcaReplay) | [集成说明](https://github.com/Continuum-AI-Corp/OrcaReplay/blob/main/docs/integrations.md) |
 
 ---
 
