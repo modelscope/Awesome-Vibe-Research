@@ -132,6 +132,7 @@
 | 项目名称 | 描述 | 类型 | Stars | 链接 | Demo | Paper |
 |---|---|---|---|---|---|---|
 | Curie | 自动化且强调严谨性的科学实验 agent，从假说澄清到实验执行、分析和报告 | agent/workflow | <!--stars:Just-Curieous/Curie-->⭐&nbsp;375<!--/stars--> | [GitHub](https://github.com/Just-Curieous/Curie) | - | [arXiv 2025](https://arxiv.org/abs/2502.16069) |
+- **[blackice-skills](https://github.com/MoonlightClarity/blackice-skills)** — 来自 [BLACKICE](https://github.com/MoonlightClarity/BLACKICE)（`v3.0.28`，Apache-2.0）的 156 项可移植 Agent Skills，涵盖文献综述、结构化分析、因果归因、独立证伪检查以及 81 项第一性原理建模模块（`fp-*`）。
 
 ---
 

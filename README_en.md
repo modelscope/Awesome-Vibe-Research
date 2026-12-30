@@ -132,6 +132,7 @@ Experiment planning, evaluation metric design, ablation planning, protocol check
 | Project | Description | Type | Stars | Link | Demo | Paper |
 |---|---|---|---|---|---|---|
 | Curie | Automated and rigorous scientific experimentation agent, spanning hypothesis clarification, execution, analysis, and reporting | agent/workflow | <!--stars:Just-Curieous/Curie-->⭐&nbsp;375<!--/stars--> | [GitHub](https://github.com/Just-Curieous/Curie) | - | [arXiv 2025](https://arxiv.org/abs/2502.16069) |
+- **[blackice-skills](https://github.com/MoonlightClarity/blackice-skills)** — 156 portable Apache-2.0 Agent Skills from [BLACKICE](https://github.com/MoonlightClarity/BLACKICE) (`v3.0.28`), including `literature-review`, `investigative-research`, `structured-analytic-techniques`, `controlled-causal-attribution`, `independent-checks-and-falsification`, and 81 composable first-principles analytical modules (`fp-*`).
 
 ---
 
