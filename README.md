@@ -78,6 +78,7 @@
 | BrainPilot | 开源多智能体科研工作台，覆盖文献调研、实验与数据分析、代码执行和写作，支持自部署、云端体验及 Graph of Trace 执行追踪 | agent/应用 | <!--stars:NeuroAIHub/BrainPilot-->⭐&nbsp;1.1k<!--/stars--> | [GitHub](https://github.com/NeuroAIHub/BrainPilot) | [Demo](https://brainpilot.chat) | [arXiv 2026](https://arxiv.org/abs/2607.15079) |
 | Raven | 多智能体 harness 上的自主实验闭环：Host Agent 把任务拆成 DAG，自主完成实验规划、代码编写、运行与评估，并只保留通过验证的改动；同一套流程也可分派给内置的研究、编程、设计、值守 Agent | agent | <!--stars:EverMind-AI/Raven-->⭐&nbsp;6.5k<!--/stars--> | [GitHub](https://github.com/EverMind-AI/Raven) | [Demo](https://raven.evermind.ai) | [arXiv 2026](https://arxiv.org/abs/2609.33439) |
 | Agon | 基于 Claude Code 插件的全学科自主科研系统，按选题、想法、方案、实验四个阶段组织多角色 agent 闭环完成文献核查、代码实现与互审；各阶段通过磁盘文件交接，可恢复、可审计，支持长时间无人值守运行 | agent | <!--stars:AutoResearch-Factory/Agon-->⭐&nbsp;60<!--/stars--> | [GitHub](https://github.com/AutoResearch-Factory/Agon) | [Website](https://haizhaoyang.github.io/research/autoresearch.html) | [arXiv 2026](https://modelscope.cn/papers/2606.24177/) |
+| SciΠvot | 评测科研 agent 在关键节点上像 Principal Investigator 一样做判断的能力；248 道题来自 6 个月真实研究中资深研究者对 LLM agent 的纠正，覆盖 26 个项目、6 个学科；5 个前沿模型里有 4 个正确率低于瞎蒙，最好的那一个也只有 63.5%，而无领域背景知识的人类轻松达到 73.4% | benchmark | <!--stars:AutoResearch-Factory/SciPIvot-->⭐ updating<!--/stars--> | [GitHub](https://github.com/AutoResearch-Factory/SciPIvot) | [Website](https://autoresearch-factory.github.io/SciPIvot/) | [arXiv 2026](https://modelscope.cn/papers/2610.21082/) |
 
 ---
 
