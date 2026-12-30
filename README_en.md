@@ -109,6 +109,7 @@ Literature search, RAG Q&A, automated survey generation, citation graph analysis
 | paper-search-mcp | MCP/CLI/Skill for agent-facing paper search across arXiv, PubMed, bioRxiv, Semantic Scholar, OpenAlex, and more | tool/skill | <!--stars:openags/paper-search-mcp-->⭐&nbsp;3.4k<!--/stars--> | [GitHub](https://github.com/openags/paper-search-mcp) | - | - |
 | Academic Paper Search | Paper search Skill/MCP for Codex and Claude Code, with cross-source search and deduplication across Crossref, PubMed, arXiv, OpenAlex, and Europe PMC, DOI/PMID verification, and citation export | tool/skill | <!--stars:wp-a/nature-academic-search-->⭐&nbsp;462<!--/stars--> | [GitHub](https://github.com/wp-a/nature-academic-search) | [Topic-scoping walkthrough (Chinese)](https://www.wpironman.top/2026/07/academic-search-topic-scoping-workflow/) | - |
 | Zotero-GPT | AI literature-reading plugin inside Zotero, supporting summarization, Q&A, tagging, and note assistance | plugin | <!--stars:MuiseDestiny/zotero-gpt-->⭐&nbsp;7.6k<!--/stars--> | [GitHub](https://github.com/MuiseDestiny/zotero-gpt) | - | - |
+| Google Scholar Scraper (Apify) | Unofficial Google Scholar scraper with an API and a hosted MCP tool, returning papers, citations and author profiles as JSON for agent literature search; needs an Apify account, whose free plan includes $5 of usage a month | tool | <!--stars:johnisanerd/Apify-Google-Scholar-API-->⭐ updating<!--/stars--> | [GitHub](https://github.com/johnisanerd/Apify-Google-Scholar-API) | [Apify](https://apify.com/johnvc/google-scholar-api) | - |
 
 ---
 
