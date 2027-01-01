@@ -78,6 +78,7 @@
 | BrainPilot | 开源多智能体科研工作台，覆盖文献调研、实验与数据分析、代码执行和写作，支持自部署、云端体验及 Graph of Trace 执行追踪 | agent/应用 | <!--stars:NeuroAIHub/BrainPilot-->⭐&nbsp;1.1k<!--/stars--> | [GitHub](https://github.com/NeuroAIHub/BrainPilot) | [Demo](https://brainpilot.chat) | [arXiv 2026](https://arxiv.org/abs/2607.15079) |
 | Raven | 多智能体 harness 上的自主实验闭环：Host Agent 把任务拆成 DAG，自主完成实验规划、代码编写、运行与评估，并只保留通过验证的改动；同一套流程也可分派给内置的研究、编程、设计、值守 Agent | agent | <!--stars:EverMind-AI/Raven-->⭐&nbsp;6.5k<!--/stars--> | [GitHub](https://github.com/EverMind-AI/Raven) | [Demo](https://raven.evermind.ai) | [arXiv 2026](https://arxiv.org/abs/2609.33439) |
 | Agon | 基于 Claude Code 插件的全学科自主科研系统，按选题、想法、方案、实验四个阶段组织多角色 agent 闭环完成文献核查、代码实现与互审；各阶段通过磁盘文件交接，可恢复、可审计，支持长时间无人值守运行 | agent | <!--stars:AutoResearch-Factory/Agon-->⭐&nbsp;60<!--/stars--> | [GitHub](https://github.com/AutoResearch-Factory/Agon) | [Website](https://haizhaoyang.github.io/research/autoresearch.html) | [arXiv 2026](https://modelscope.cn/papers/2606.24177/) |
+| CS Research Skill | 面向计算机领域全生命周期的零依赖科研与论文发表 Skill，覆盖 10 大 CS 方向与 274 个全梯度会刊库（CCF/CORE/Nature CS/中文 T1–T3），内置 9 个纯 Python 确定性工具脚本（多源趋势雷达、2-Hop 文献调研、数据集防泄露取证与 Croissant 1.0、契约化多种子实验、可编辑 draw.io 架构图、逐字段文献纠错、全周期投稿倒排、Rebuttal 核验与发表后引文画像） | skill | <!--stars:Eapp1e/cs-research-skill-->⭐ updating<!--/stars--> | [GitHub](https://github.com/Eapp1e/cs-research-skill) | [实测案例库](https://github.com/Eapp1e/cs-research-skill/blob/main/examples/README.md) | - |
 
 ---
 
