@@ -109,6 +109,7 @@
 | paper-search-mcp | 面向 agent 的论文检索 MCP/CLI/Skill，支持 arXiv、PubMed、bioRxiv、Semantic Scholar、OpenAlex 等来源 | tool/skill | <!--stars:openags/paper-search-mcp-->⭐&nbsp;3.4k<!--/stars--> | [GitHub](https://github.com/openags/paper-search-mcp) | - | - |
 | Academic Paper Search | 面向 Codex 和 Claude Code 的论文检索 Skill/MCP，跨 Crossref、PubMed、arXiv、OpenAlex、Europe PMC 检索去重，支持 DOI/PMID 核验与引用导出 | tool/skill | <!--stars:wp-a/nature-academic-search-->⭐&nbsp;464<!--/stars--> | [GitHub](https://github.com/wp-a/nature-academic-search) | [开题检索实测](https://www.wpironman.top/2026/07/academic-search-topic-scoping-workflow/) | - |
 | Zotero-GPT | Zotero 内的 AI 文献阅读插件，支持在文献库中进行摘要、问答、标签和笔记辅助 | plugin | <!--stars:MuiseDestiny/zotero-gpt-->⭐&nbsp;7.6k<!--/stars--> | [GitHub](https://github.com/MuiseDestiny/zotero-gpt) | - | - |
+| Google Scholar Scraper (Apify) | 非官方 Google Scholar 抓取 API 与托管 MCP 工具，按关键词返回论文、引用格式和作者主页的 JSON，供 agent 做文献检索；需 Apify 账号，免费计划每月含 $5 额度 | tool | <!--stars:johnisanerd/Apify-Google-Scholar-API-->⭐ updating<!--/stars--> | [GitHub](https://github.com/johnisanerd/Apify-Google-Scholar-API) | [Apify](https://apify.com/johnvc/google-scholar-api) | - |
 
 ---
 
